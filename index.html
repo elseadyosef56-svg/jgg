@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legacy Communications & Events | تنظيم فعاليات وإعلام وعلاقات عامة</title>
+    <meta name="description" content="شركة Legacy Communications & Events تقدم خدمات تنظيم الفعاليات، المؤتمرات، الإعلام، العلاقات العامة، التصميم، الطباعة، الضيافة، والتغطية الإعلامية باحترافية في ليبيا.">
+    <meta property="og:title" content="Legacy Communications & Events">
+    <meta property="og:description" content="نصنع حضورًا… ونبني أثرًا يدوم. خبراء تنظيم الفعاليات والمؤتمرات.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts: Cairo for Arabic, Playfair Display for English Brand -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            100: '#FBF5B7',
+                            200: '#FCF6BA',
+                            300: '#E6D070',
+                            400: '#D4AF37', /* Primary Gold */
+                            500: '#BF953F',
+                            600: '#AA771C',
+                            700: '#8A5A19',
+                        },
+                        dark: {
+                            900: '#0a0a0a',
+                            800: '#141414',
+                            700: '#1f1f1f',
+                        }
+                    },
+                    backgroundImage: {
+                        'gold-gradient': 'linear-gradient(135deg, #BF953F 0%, #FCF6BA 25%, #D4AF37 50%, #FBF5B7 75%, #AA771C 100%)',
+                        'dark-gradient': 'linear-gradient(to bottom, #0a0a0a, #141414)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Base Styling */
+        body {
+            background-color: #0a0a0a;
+            color: #e5e7eb;
+            overflow-x: hidden;
+        }
+
+        /* Typography & Gradients */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #BF953F, #FCF6BA, #D4AF37, #AA771C);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+            animation: shine 5s linear infinite;
+        }
+
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        /* Glassmorphism */
+        .glass {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+
+        .glass-card {
+            background: linear-gradient(145deg, rgba(30, 30, 30, 0.8) 0%, rgba(10, 10, 10, 0.9) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%; width: 50%; height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.05), transparent);
+            transform: skewX(-20deg);
+            transition: all 0.6s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.6);
+            box-shadow: 0 10px 40px -10px rgba(212, 175, 55, 0.2);
+        }
+
+        .glass-card:hover::before {
+            left: 200%;
+        }
+
+        /* Buttons */
+        .btn-gold {
+            background: linear-gradient(135deg, #BF953F, #D4AF37);
+            color: #000;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        
+        .btn-gold::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(135deg, #FCF6BA, #BF953F);
+            z-index: -1;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+
+        .btn-gold:hover::after {
+            transform: translateY(0);
+        }
+
+        .btn-outline-gold {
+            border: 1px solid #D4AF37;
+            color: #D4AF37;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-outline-gold:hover {
+            background: rgba(212, 175, 55, 0.1);
+            box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Cinematic Backgrounds */
+        .hero-bg {
+            position: relative;
+            background: radial-gradient(circle at 50% 50%, #2a220a 0%, #0a0a0a 70%);
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(212, 175, 55, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 85% 30%, rgba(212, 175, 55, 0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Portfolio Placeholders */
+        .portfolio-item {
+            aspect-ratio: 16/9;
+            background: linear-gradient(45deg, #111, #1a1a1a);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            border: 1px solid rgba(212, 175, 55, 0.18);
+        }
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: contain;
+            background: #080808;
+            transition: transform 0.4s ease;
+        }
+        .portfolio-item:hover img {
+            transform: scale(1.03);
+        }
+        .portfolio-item::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .portfolio-item:hover::after {
+            opacity: 1;
+        }
+        .portfolio-content {
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            right: 0;
+            padding: 20px;
+            z-index: 2;
+            opacity: 0;
+            transition: all 0.3s ease;
+            text-align: right;
+        }
+        .portfolio-item:hover .portfolio-content {
+            bottom: 0;
+            opacity: 1;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #D4AF37;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-black">
+
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 py-4 border-b border-transparent">
+        <div class="container mx-auto px-4 md:px-8 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-2xl md:text-3xl tracking-wider text-white hover:text-gold-400 transition-colors">Legacy</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex gap-8 items-center font-semibold text-sm">
+                <a href="#home" class="hover:text-gold-400 transition-colors">الرئيسية</a>
+                <a href="#about" class="hover:text-gold-400 transition-colors">من نحن</a>
+                <a href="#services" class="hover:text-gold-400 transition-colors">خدماتنا</a>
+                <a href="#meetings" class="hover:text-gold-400 transition-colors">لقاءات الأعمال</a>
+                <a href="#why-us" class="hover:text-gold-400 transition-colors">لماذا نحن</a>
+                <a href="#portfolio" class="hover:text-gold-400 transition-colors">أعمالنا</a>
+                <a href="https://wa.me/218918412468" target="_blank" class="glass px-5 py-2 rounded-full border-gold-400/30 text-gold-400 hover:bg-gold-400/10 flex items-center gap-2">
+                    <i class="fab fa-whatsapp text-lg"></i>
+                    <span>تواصل معنا</span>
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gold-400 focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full glass border-t border-white/10 flex flex-col items-start px-8 py-6 gap-4 font-semibold shadow-2xl">
+            <a href="#home" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">الرئيسية</a>
+            <a href="#about" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">من نحن</a>
+            <a href="#services" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">خدماتنا</a>
+            <a href="#meetings" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">لقاءات الأعمال</a>
+            <a href="#why-us" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">لماذا نحن</a>
+            <a href="#portfolio" class="w-full text-right border-b border-white/5 pb-2 hover:text-gold-400 mobile-link">أعمالنا</a>
+            <a href="https://wa.me/218918412468" target="_blank" class="w-full text-gold-400 flex items-center gap-2 mt-2">
+                <i class="fab fa-whatsapp text-xl"></i>
+                <span>تواصل معنا عبر واتساب</span>
+            </a>
+        </div>
+    </header>
+
+    <section id="home" class="hero-bg min-h-screen flex items-center justify-center pt-20 overflow-hidden relative">
+        <div class="container mx-auto px-4 md:px-8 z-10 text-center">
+            <div class="max-w-4xl mx-auto reveal">
+                <h1 class="font-serif text-6xl md:text-8xl lg:text-9xl font-bold mb-2 tracking-wide text-gold-gradient drop-shadow-[0_0_15px_rgba(212,175,55,0.3)]">
+                    Legacy
+                </h1>
+                <h2 class="text-xl md:text-2xl lg:text-3xl font-light text-gray-300 mb-10 tracking-widest uppercase">
+                    Communications & Events
+                </h2>
+                
+                <div class="glass p-8 md:p-12 rounded-2xl mx-auto mb-12 shadow-2xl relative">
+                    <i class="fas fa-quote-right absolute top-4 right-6 text-gold-400/20 text-4xl"></i>
+                    <p class="text-xl md:text-2xl leading-relaxed font-semibold text-white">
+                        "أول منافس لنا هو طموحنا. نضع الهدف ونسعى جاهدين لتحقيقه بعقولنا المبدعة التي تُجسّد الرؤية وتُحدث فرقًا في عالم التسويق وتنظيم الفعاليات."
+                    </p>
+                </div>
+
+                <p class="text-lg text-gray-400 mb-10 max-w-2xl mx-auto">
+                    في Legacy Communications & Events، لا نكتفي بتنظيم الفعاليات… بل نصنع حضورًا، ونبني أثرًا يدوم.
+                </p>
+
+                <div class="flex justify-center items-center">
+                    <a href="#about" class="btn-gold px-12 py-4 rounded-full font-bold text-lg shadow-[0_0_20px_rgba(212,175,55,0.4)] w-full sm:w-auto">
+                        من نحن
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-dark-800 relative">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="reveal">
+                    <h3 class="text-gold-400 text-lg font-bold mb-2 flex items-center gap-4">
+                        <span class="w-12 h-[1px] bg-gold-400 block"></span>
+                        من نحن
+                    </h3>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-8 leading-tight">
+                        نصنع الإرث، <br><span class="text-gold-gradient">لا نكتفي بالحدث.</span>
+                    </h2>
+                    <div class="text-gray-300 space-y-6 text-lg leading-relaxed">
+                        <p>
+                            في Legacy Communications & Events، نحن لا نقوم بتنظيم الفعاليات فحسب، بل نصيغ تجارب متكاملة ونصمم منصات استراتيجية لنمو الأعمال. نحن الشريك الموثوق والقوة المحركة وراء التجمعات التي تجمع قادة الفكر، وصنّاع القرار، والمبتكرين من مختلف القطاعات.
+                        </p>
+                        <p>
+                            مهمتنا تتجاوز التنفيذ؛ نحن متخصصون في تحويل الأفكار الطموحة إلى تجارب احترافية متكاملة تترك أثرًا اقتصاديًا واجتماعيًا مستدامًا، وتضع علامتكم التجارية في قلب الحدث.
+                        </p>
+                    </div>
+                </div>
+                <div class="reveal relative">
+                    <!-- Elegant Abstract Visual instead of placeholder image -->
+                    <div class="glass-card rounded-2xl p-2 h-full min-h-[400px] flex items-center justify-center relative overflow-hidden group">
+                        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0icmdiYSgyMTIsIDE3NSwgNTUsIDAuMikiLz48L3N2Zz4=')] opacity-50 group-hover:opacity-100 transition-opacity duration-700"></div>
+                        <div class="absolute w-64 h-64 border border-gold-400/30 rounded-full animate-[spin_20s_linear_infinite]"></div>
+                        <div class="absolute w-48 h-48 border border-gold-400/20 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+                        <h3 class="font-serif text-5xl text-gold-400/50 font-bold z-10 select-none drop-shadow-2xl">Legacy</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32 relative bg-dark-900 border-y border-white/5 overflow-hidden">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 left-0 w-full h-full pointer-events-none flex justify-center items-center opacity-5">
+            <i class="fas fa-crown text-[20rem] text-gold-400"></i>
+        </div>
+        
+        <div class="container mx-auto px-4 md:px-8 text-center relative z-10 reveal">
+            <i class="fas fa-gem text-gold-400 text-4xl mb-8 drop-shadow-[0_0_10px_rgba(212,175,55,0.5)]"></i>
+            <div class="max-w-4xl mx-auto text-xl md:text-3xl leading-relaxed font-light space-y-8 text-gray-200">
+                <p>
+                    في Legacy Communications & Events، لا نرى الإبداع كفكرة فقط… <strong class="text-gold-400 font-bold">بل كقوة تصنع التأثير.</strong>
+                </p>
+                <p>
+                    نصمم تجارب تُظهر ما لم يُرَ من قبل، بأسلوب يُلهم، يُحفّز، ويُجسد قصة ذات معنى.
+                </p>
+                <p class="text-lg md:text-2xl text-gray-400">
+                    نؤمن أن بناء علامة تجارية ناجحة يبدأ بفهم عميق للجمهور، والتواصل معه برسائل واضحة تعبّر عن القيم وتُبرز التميّز. من خلال الفعاليات، والإعلام، والعلاقات العامة، نبتكر تجارب ورسائل ذكية تُخاطب الجمهور مباشرة، وتدفعه للتفاعل، والانتباه، واتخاذ خطوات حقيقية.
+                </p>
+                <p class="text-2xl md:text-4xl font-bold text-white mt-12 pt-8 border-t border-gold-400/20 inline-block px-12">
+                    في Legacy… لا نكتفي بالتنظيم، <br>
+                    <span class="text-gold-gradient block mt-4">بل نصنع حضورًا… ونبني أثرًا يدوم.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-dark-800">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16 reveal">
+                <h3 class="text-gold-400 text-lg font-bold mb-2 tracking-widest">ما نقدمه</h3>
+                <h2 class="text-4xl md:text-5xl font-bold">خدماتنا <span class="text-gold-gradient">الاحترافية</span></h2>
+                <div class="w-24 h-1 bg-gold-gradient mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                
+                <!-- Service 1 -->
+                <div class="glass-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">تنظيم الفعاليات والمؤتمرات</h3>
+                    <p class="text-gray-400 mb-6 text-sm">تنظيم المؤتمرات، المعارض، الاجتماعات، الافتتاحات، والفعاليات الرسمية بأسلوب احترافي متكامل من التخطيط إلى التنفيذ.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنظيم المؤتمرات والمعارض</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنظيم الافتتاحات الرسمية</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> ترتيب الاجتماعات ولقاءات الأعمال</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> إدارة قاعات المؤتمرات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنسيق البرامج وإدارة الحضور</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">الديكور وتجهيز المواقع</h3>
+                    <p class="text-gray-400 mb-6 text-sm">تصميم وتنفيذ ديكور متكامل للفعاليات والمناسبات بما يعكس هوية العلامة التجارية ويمنح الحدث حضورًا بصريًا فاخرًا.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> أقواس للافتتاحيات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> طاولات وكراسي وإضاءة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> ديكور مخصص حسب هوية الشركة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> طباعة بشعار الشركة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تجهيز الأجنحة في المعارض</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">خدمات الضيافة وتقديم الطعام</h3>
+                    <p class="text-gray-400 mb-6 text-sm">تنسيق بوفيهات وخدمات ضيافة راقية للفعاليات والاجتماعات والمؤتمرات.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> بوفيه قهوة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> بوفيه غداء وعشاء</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> هدايا للضيوف</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنسيق طاولات الضيافة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> خدمة تقديم احترافية</li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">فريق ضيافة محترف</h3>
+                    <p class="text-gray-400 mb-6 text-sm">نوفر فريقًا محترفًا من النوادل والموظفين للفعاليات الرسمية مع زي موحد وتنظيم راقٍ.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> نوادل محترفون بزي رسمي</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> إدارة استقبال الضيوف</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنظيم حركة الحضور</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> دعم كامل أثناء الفعالية</li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">الحجز والتنسيق</h3>
+                    <p class="text-gray-400 mb-6 text-sm">خدمات حجز وتنسيق للفنادق والقاعات وقاعات الاجتماعات والمؤتمرات بما يناسب طبيعة الحدث.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> حجز فنادق</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> حجز قاعات ومؤتمرات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> حجز قاعات اجتماعات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تنسيق كامل مع الجهات المستضيفة</li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">الخدمات الإعلامية</h3>
+                    <p class="text-gray-400 mb-6 text-sm">خدمات إعلامية متكاملة تشمل التصوير، صناعة المحتوى، الإنتاج الإعلامي، والتغطية المباشرة.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تصوير فيديو وفوتوغرافي</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> صناعة مقاطع وفيديوهات ريلز</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> بث مباشر وإنتاج إعلامي</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> فيديوهات برومو</li>
+                    </ul>
+                </div>
+
+                <!-- Service 7 -->
+                <div class="glass-card p-8 rounded-2xl reveal">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">التغطية الإعلامية والعلاقات</h3>
+                    <p class="text-gray-400 mb-6 text-sm">إدارة التواصل بين الصحفيين والشخصيات العامة مع تغطية إعلامية احترافية تعزز حضور الحدث.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> إدارة العلاقات الإعلامية</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> التنسيق مع الصحفيين والشخصيات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تغطية إعلامية احترافية</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> إبراز الحدث إعلاميًا</li>
+                    </ul>
+                </div>
+
+                <!-- Service 8 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">التصميم والطباعة والهوية</h3>
+                    <p class="text-gray-400 mb-6 text-sm">حلول تصميم وطباعة متكاملة للعلامات التجارية والفعاليات والمعارض.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تصميم الشعارات والهوية البصرية</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> منشورات التواصل وتصميمات 3D</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> رول أب، X-Stand، بطاقات عمل</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تجهيز هدايا وملفات الشركات</li>
+                    </ul>
+                </div>
+
+                <!-- Service 9 -->
+                <div class="glass-card p-8 rounded-2xl reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">العروض التسويقية والإبداعية</h3>
+                    <p class="text-gray-400 mb-6 text-sm">نصمم عروضًا تسويقية مبتكرة تساعد الشركات على الظهور بشكل احترافي وجذب العملاء.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> شاشات مسطحة دعائية وبوسترات</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> أعلام وبطاقات تعريف</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> إعلانات خارجية وخلفيات دعائية</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> عروض تقديمية للشركات</li>
+                    </ul>
+                </div>
+
+                <!-- Service 10 -->
+                <div class="glass-card p-8 rounded-2xl reveal lg:col-start-2">
+                    <div class="w-16 h-16 rounded-full bg-gold-400/10 flex items-center justify-center text-gold-400 text-2xl mb-6 shadow-[0_0_15px_rgba(212,175,55,0.2)]">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-4">تشغيل الأنظمة التقنية</h3>
+                    <p class="text-gray-400 mb-6 text-sm">تجهيز وتشغيل الشاشات، المسرح، الإضاءة، الفلاشات، وأنظمة الصوت باحترافية عالية.</p>
+                    <ul class="text-gray-300 text-sm space-y-2 font-medium">
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> شاشات عرض وإعلانات مسطحة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تجهيز المسرح والإضاءة</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> أنظمة الصوت</li>
+                        <li class="flex items-start gap-2"><i class="fas fa-check text-gold-400 mt-1 text-xs"></i> تجهيز تقني كامل للحدث</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="meetings" class="py-24 relative overflow-hidden bg-dark-900">
+        <!-- Golden Network Lines Background -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#D4AF37 1px, transparent 1px); background-size: 30px 30px;"></div>
+        
+        <div class="container mx-auto px-4 md:px-8 relative z-10">
+            <div class="glass p-10 md:p-16 rounded-3xl border border-gold-400/30 text-center max-w-5xl mx-auto reveal">
+                <i class="fas fa-handshake text-5xl md:text-6xl text-gold-400 mb-8 drop-shadow-lg"></i>
+                <h2 class="text-3xl md:text-5xl font-bold mb-6 text-white leading-tight">
+                    تنظيم اجتماعات ولقاءات وترتيب الصفقات <br>
+                    <span class="text-gold-gradient">مع رجال الأعمال في ليبيا</span>
+                </h2>
+                <div class="w-32 h-1 bg-gold-400 mx-auto mb-8 rounded-full opacity-50"></div>
+                <p class="text-lg md:text-2xl text-gray-300 leading-relaxed font-light">
+                    نساعد الشركات ورواد الأعمال على تنظيم لقاءات مهنية عالية المستوى، وترتيب اجتماعات استراتيجية مع كبار رجال الأعمال والتجار، ضمن بيئة احترافية تعزز الثقة وتفتح فرصًا جديدة للنمو.
+                </p>
+                <div class="mt-12 flex justify-center gap-8 text-gold-400/50 text-3xl md:text-4xl">
+                    <i class="fas fa-building hover:text-gold-400 transition-colors cursor-pointer"></i>
+                    <i class="fas fa-globe hover:text-gold-400 transition-colors cursor-pointer"></i>
+                    <i class="fas fa-chart-pie hover:text-gold-400 transition-colors cursor-pointer"></i>
+                    <i class="fas fa-users-cog hover:text-gold-400 transition-colors cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-us" class="py-24 bg-dark-800">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">لماذا <span class="font-serif tracking-wider text-gold-gradient">Legacy</span>؟</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cards -->
+                <div class="glass-card p-6 rounded-xl text-center reveal">
+                    <i class="fas fa-eye text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">رؤية إبداعية واضحة</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 100ms;">
+                    <i class="fas fa-cogs text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">تنفيذ احترافي متكامل</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 200ms;">
+                    <i class="fas fa-star text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">خبرة في تنظيم الفعاليات والإعلام</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 300ms;">
+                    <i class="fas fa-search text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">اهتمام بالتفاصيل</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal">
+                    <i class="fas fa-lightbulb text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">حلول تسويقية وإعلامية ذكية</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 100ms;">
+                    <i class="fas fa-crown text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">تجربة فاخرة تليق بالعلامات التجارية</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 200ms;">
+                    <i class="fas fa-rocket text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">قدرة على تحويل الأفكار إلى حضور مؤثر</h4>
+                </div>
+                <div class="glass-card p-6 rounded-xl text-center reveal" style="transition-delay: 300ms;">
+                    <i class="fas fa-comments text-3xl text-gold-400 mb-4"></i>
+                    <h4 class="font-bold text-lg text-white">تواصل مباشر واحترافي</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 bg-dark-900 border-t border-white/5">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 reveal">
+                <div>
+                    <h3 class="text-gold-400 text-lg font-bold mb-2">معرض الصور</h3>
+                    <h2 class="text-4xl md:text-5xl font-bold text-gold-gradient">معرض الصور</h2>
+                </div>
+                <a href="https://wa.me/218918412468" target="_blank" class="text-gold-400 hover:text-gold-200 transition-colors mt-4 md:mt-0 font-semibold border-b border-gold-400 pb-1">
+                    معرض الصور <i class="fas fa-arrow-left ml-2 text-sm"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <div class="portfolio-item rounded-lg overflow-hidden reveal">
+                    <img src="assets/portfolio/meetings-business-libya.jpeg" alt="تنظيم اجتماعات ولقاءات الأعمال في ليبيا" loading="lazy">
+                    <div class="portfolio-content">
+                        <h4 class="text-gold-400 font-bold text-xl">لقاءات واجتماعات الأعمال</h4>
+                        <p class="text-gold-100 text-sm">تنظيم لقاءات وصفقات مع رجال الأعمال في ليبيا</p>
+                    </div>
+                </div>
+                <div class="portfolio-item rounded-lg overflow-hidden reveal" style="transition-delay: 100ms;">
+                    <img src="assets/portfolio/presentation-services.jpeg" alt="خدمات التقديم والضيافة والتجهيز" loading="lazy">
+                    <div class="portfolio-content">
+                        <h4 class="text-gold-400 font-bold text-xl">خدمات التقديم والضيافة</h4>
+                        <p class="text-gold-100 text-sm">تجهيزات ضيافة وفريق استقبال احترافي</p>
+                    </div>
+                </div>
+                <div class="portfolio-item rounded-lg overflow-hidden reveal" style="transition-delay: 200ms;">
+                    <img src="assets/portfolio/photography-services.jpeg" alt="خدمات التصوير الفوتوغرافي والفيديو" loading="lazy">
+                    <div class="portfolio-content">
+                        <h4 class="text-gold-400 font-bold text-xl">التصوير الفوتوغرافي</h4>
+                        <p class="text-gold-100 text-sm">صور وفيديوهات وتغطية احترافية</p>
+                    </div>
+                </div>
+                <div class="portfolio-item rounded-lg overflow-hidden reveal">
+                    <img src="assets/portfolio/marketing-displays.jpeg" alt="عروض تسويقية إبداعية وهوية بصرية" loading="lazy">
+                    <div class="portfolio-content">
+                        <h4 class="text-gold-400 font-bold text-xl">عروض تسويقية إبداعية</h4>
+                        <p class="text-gold-100 text-sm">حلول إعلانية ومطبوعات وهوية بصرية</p>
+                    </div>
+                </div>
+                <div class="portfolio-item rounded-lg overflow-hidden reveal lg:col-span-2" style="transition-delay: 100ms;">
+                    <img src="assets/portfolio/femron-product.jpeg" alt="تصوير منتجات احترافي" loading="lazy">
+                    <div class="portfolio-content">
+                        <h4 class="text-gold-400 font-bold text-xl">تصوير المنتجات</h4>
+                        <p class="text-gold-100 text-sm">إظهار المنتجات بصورة تسويقية فاخرة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-dark-800">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-4xl md:text-5xl font-bold">كيف <span class="text-gold-gradient">نعمل؟</span></h2>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-8 relative z-10">
+                <!-- Process Step -->
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">1</span>
+                    <h4 class="text-white text-sm font-semibold">فهم الهدف</h4>
+                </div>
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal" style="transition-delay: 100ms;">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">2</span>
+                    <h4 class="text-white text-sm font-semibold">بناء الفكرة</h4>
+                </div>
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal" style="transition-delay: 200ms;">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">3</span>
+                    <h4 class="text-white text-sm font-semibold">التخطيط التفصيلي</h4>
+                </div>
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal" style="transition-delay: 300ms;">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">4</span>
+                    <h4 class="text-white text-sm font-semibold">تنفيذ الفعالية</h4>
+                </div>
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal" style="transition-delay: 400ms;">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">5</span>
+                    <h4 class="text-white text-sm font-semibold">التغطية الإعلامية</h4>
+                </div>
+                <div class="glass-card w-40 h-40 rounded-full flex flex-col items-center justify-center text-center p-4 border-2 border-gold-400/30 reveal" style="transition-delay: 500ms;">
+                    <span class="text-gold-400 font-bold text-2xl mb-1">6</span>
+                    <h4 class="text-white text-sm font-semibold">قياس الأثر</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 hero-bg border-t border-gold-400/20">
+        <div class="container mx-auto px-4 md:px-8 text-center reveal">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6 text-white">ابدأ فعالية <span class="text-gold-gradient">تترك أثرًا</span></h2>
+            <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
+                تواصل معنا الآن لتحويل فكرتك إلى تجربة احترافية تُبهر جمهورك وتُبرز علامتك التجارية. نحن جاهزون لصناعة حضور يليق بطموحك.
+            </p>
+            
+            <div class="glass p-8 md:p-12 rounded-3xl max-w-lg mx-auto border-gold-400/40 shadow-[0_0_30px_rgba(212,175,55,0.15)] relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-gold-400/10 rounded-full blur-3xl"></div>
+                <div class="absolute bottom-0 left-0 w-32 h-32 bg-gold-400/10 rounded-full blur-3xl"></div>
+                
+                <h3 class="text-2xl font-bold text-white mb-8">معلومات التواصل</h3>
+                
+                <div class="space-y-6">
+                    <a href="tel:0918412468" class="flex items-center justify-center gap-4 text-2xl font-bold text-gold-400 hover:text-white transition-colors group">
+                        <div class="w-12 h-12 rounded-full bg-gold-400/10 flex items-center justify-center group-hover:bg-gold-400 group-hover:text-black transition-all">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <span dir="ltr">0918412468</span>
+                    </a>
+                    
+                    <a href="https://wa.me/218918412468" target="_blank" class="btn-gold flex items-center justify-center gap-3 w-full py-4 rounded-xl text-xl font-bold shadow-lg">
+                        <i class="fab fa-whatsapp text-3xl"></i>
+                        تواصل عبر واتساب مباشر
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark-900 border-t border-white/5 pt-16 pb-8">
+        <div class="container mx-auto px-4 md:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-8 mb-12">
+                <div class="text-center md:text-right">
+                    <h2 class="font-serif text-3xl text-white font-bold mb-2">Legacy</h2>
+                    <p class="text-gray-400 text-sm tracking-widest uppercase">Communications & Events</p>
+                    <p class="text-gold-400 mt-4 font-semibold">"نصنع حضورًا… ونبني أثرًا يدوم."</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="https://wa.me/218918412468" target="_blank" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:text-gold-400 hover:border-gold-400 transition-all">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                    </a>
+                    <a href="tel:0918412468" class="w-12 h-12 rounded-full glass flex items-center justify-center text-white hover:text-gold-400 hover:border-gold-400 transition-all">
+                        <i class="fas fa-phone text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="text-center border-t border-white/5 pt-8 text-gray-500 text-sm">
+                <p>&copy; <span id="year"></span> Legacy Communications & Events. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/218918412468" target="_blank" class="fixed bottom-6 left-6 z-50 w-14 h-14 bg-green-500 rounded-full flex items-center justify-center text-white text-3xl shadow-[0_0_20px_rgba(34,197,94,0.5)] hover:scale-110 transition-transform duration-300 animate-bounce">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('glass', 'shadow-lg');
+                navbar.classList.remove('py-4', 'border-transparent');
+                navbar.classList.add('py-2', 'border-white/10');
+            } else {
+                navbar.classList.remove('glass', 'shadow-lg', 'py-2', 'border-white/10');
+                navbar.classList.add('py-4', 'border-transparent');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+
+        // Close mobile menu on link click
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileBtn.querySelector('i').classList.remove('fa-times');
+                mobileBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    // Optional: stop observing once revealed
+                    // observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const revealOptions = {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, revealOptions);
+
+        revealElements.forEach(el => {
+            revealObserver.observe(el);
+        });
+
+        // Trigger reveal on load for elements already in viewport
+        setTimeout(() => {
+            revealElements.forEach(el => {
+                const rect = el.getBoundingClientRect();
+                if (rect.top < window.innerHeight) {
+                    el.classList.add('active');
+                }
+            });
+        }, 100);
+    </script>
+</body>
+</html>
